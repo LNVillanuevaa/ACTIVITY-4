@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="register-page">
+  <section class="form-section">
+    <h2>Register</h2>
+    <form id="registerForm">
+      <input type="text" id="newUser" name="newUser" placeholder="Choose Username" required />
+      <input type="password" id="newPass" name="newPass" placeholder="Choose Password" required />
+      <button type="submit">Register</button>
+    </form>
+    <p>Already have an account? <a href="login.html">Login here</a></p>
+  </section>
+
+  <script>
+    document.getElementById("registerForm").addEventListener("submit", function(e){
+      e.preventDefault();
+      alert("✅ Registration successful! Please login with your new account.");
+      window.location.href = "login.html";
+    });
+  </script>
+</body>
+</html>
